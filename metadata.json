@@ -1,0 +1,6 @@
+{
+  "name": "Image & PDF Toolbox",
+  "description": "All-in-one professional toolbox with 10 powerful utilities: Image Resizer, Compressor, Converter, Cropper, Image to PDF, PDF to Image, Passport Photo Maker, AI Background Remover, Background Changer, and Image to Text OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
